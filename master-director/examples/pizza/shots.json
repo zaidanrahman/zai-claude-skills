@@ -1,0 +1,156 @@
+[
+ {
+  "id": "1A",
+  "scene": 1,
+  "from": 0,
+  "to": 42,
+  "text": "Pizza termahal di dunia,"
+ },
+ {
+  "id": "1B",
+  "scene": 1,
+  "from": 42,
+  "to": 90,
+  "text": "dan kamu yang terima bayarannya."
+ },
+ {
+  "id": "2A",
+  "scene": 2,
+  "from": 90,
+  "to": 117,
+  "text": "Mei 2010."
+ },
+ {
+  "id": "2B",
+  "scene": 2,
+  "from": 117,
+  "to": 186,
+  "text": "Seorang programmer di Florida, Laszlo Hanyecz,"
+ },
+ {
+  "id": "2C",
+  "scene": 2,
+  "from": 186,
+  "to": 255,
+  "text": "nawarin 10.000 bitcoin buat dua pizza."
+ },
+ {
+  "id": "2D",
+  "scene": 2,
+  "from": 255,
+  "to": 297,
+  "text": "Kamu umur 19 tahun,"
+ },
+ {
+  "id": "2E",
+  "scene": 2,
+  "from": 297,
+  "to": 339,
+  "text": "dan kamu bilang oke."
+ },
+ {
+  "id": "2F",
+  "scene": 2,
+  "from": 339,
+  "to": 378,
+  "text": "Kamu telepon Papa John's,"
+ },
+ {
+  "id": "3A",
+  "scene": 3,
+  "from": 378,
+  "to": 438,
+  "text": "dan pizzanya dikirim ke rumah dia."
+ },
+ {
+  "id": "3B",
+  "scene": 3,
+  "from": 438,
+  "to": 477,
+  "text": "Tagihannya 25 dolar."
+ },
+ {
+  "id": "4A",
+  "scene": 4,
+  "from": 477,
+  "to": 588,
+  "text": "Bitcoin yang kamu terima waktu itu bernilai sekitar 41 dolar."
+ },
+ {
+  "id": "4B",
+  "scene": 4,
+  "from": 588,
+  "to": 630,
+  "text": "Follow Alpha Cuan dulu,"
+ },
+ {
+  "id": "4C",
+  "scene": 4,
+  "from": 630,
+  "to": 696,
+  "text": "karena bitcoin itu nggak lama kamu pegang."
+ },
+ {
+  "id": "5A",
+  "scene": 5,
+  "from": 696,
+  "to": 750,
+  "text": "Kamu cairkan buat jalan-jalan."
+ },
+ {
+  "id": "6A",
+  "scene": 6,
+  "from": 750,
+  "to": 780,
+  "text": "Tahun 2018,"
+ },
+ {
+  "id": "6B",
+  "scene": 6,
+  "from": 780,
+  "to": 885,
+  "text": "10.000 bitcoin itu bernilai sekitar 83 juta dolar."
+ },
+ {
+  "id": "6C",
+  "scene": 6,
+  "from": 885,
+  "to": 969,
+  "text": "Mei 2025, waktu bitcoin lagi cetak rekor harga,"
+ },
+ {
+  "id": "6D",
+  "scene": 6,
+  "from": 969,
+  "to": 1050,
+  "text": "nilainya sekitar 1,1 miliar dolar."
+ },
+ {
+  "id": "6E",
+  "scene": 6,
+  "from": 1050,
+  "to": 1164,
+  "text": "Per 8 Desember 2026, sekitar 463 juta dolar."
+ },
+ {
+  "id": "7A",
+  "scene": 7,
+  "from": 1164,
+  "to": 1224,
+  "text": "Laszlo bilang dia nggak nyesel."
+ },
+ {
+  "id": "8A",
+  "scene": 8,
+  "from": 1224,
+  "to": 1314,
+  "text": "Sementara kamu menyesal nggak nyimpan bitcoin itu."
+ },
+ {
+  "id": "8B",
+  "scene": 8,
+  "from": 1314,
+  "to": 1362,
+  "text": "Itu sebabnya ini disebut"
+ }
+]

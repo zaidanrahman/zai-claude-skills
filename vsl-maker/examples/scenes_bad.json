@@ -1,0 +1,139 @@
+{
+ "orientation": "horizontal",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "safeZonePct": 0.05,
+ "panelMarginPct": 0.04,
+ "balanceTolerance": 0.12,
+ "minShotSec": 0.8,
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "hook",
+   "from": 0,
+   "to": 3.06,
+   "panels": [
+    {
+     "id": "main",
+     "x": 0,
+     "y": 0,
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "elements": [
+    {
+     "id": "bg",
+     "type": "video",
+     "bleed": true,
+     "src": "broll/polo.mp4"
+    },
+    {
+     "id": "cap1",
+     "type": "text",
+     "role": "caption",
+     "text": "Everything you are about to see",
+     "x": 40,
+     "y": 470,
+     "w": 800,
+     "h": 140,
+     "fontSize": 56,
+     "from": 0,
+     "to": 1.6
+    },
+    {
+     "id": "cap2",
+     "type": "text",
+     "role": "caption",
+     "text": "was made by AI, including me.",
+     "x": 560,
+     "y": 470,
+     "w": 800,
+     "h": 140,
+     "fontSize": 56,
+     "from": 1.6,
+     "to": 3.06
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "beat": "opportunity",
+   "from": 3.06,
+   "to": 7.6,
+   "panels": [
+    {
+     "id": "left",
+     "x": 0,
+     "y": 0,
+     "w": 0.5,
+     "h": 1
+    },
+    {
+     "id": "right",
+     "x": 0.5,
+     "y": 0,
+     "w": 0.5,
+     "h": 1
+    }
+   ],
+   "elements": [
+    {
+     "id": "face",
+     "type": "focal",
+     "panel": "left",
+     "x": 250,
+     "y": 250,
+     "w": 460,
+     "h": 560,
+     "weight": 2
+    },
+    {
+     "id": "card",
+     "type": "image",
+     "panel": "right",
+     "x": 1500,
+     "y": 300,
+     "w": 330,
+     "h": 340,
+     "src": "proof/ui.png"
+    },
+    {
+     "id": "cap3",
+     "type": "text",
+     "role": "caption",
+     "text": "Something massive happened",
+     "x": 1140,
+     "y": 560,
+     "w": 600,
+     "h": 80,
+     "fontSize": 48,
+     "from": 3.06,
+     "to": 5.0,
+     "panel": "right"
+    },
+    {
+     "id": "cap4",
+     "type": "text",
+     "role": "caption",
+     "text": "AI learned how to create 5000 videos",
+     "x": 1140,
+     "y": 700,
+     "w": 600,
+     "h": 140,
+     "fontSize": 30,
+     "from": 5.0,
+     "to": 7.6,
+     "panel": "right"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "from": 7.6,
+   "to": 8.0,
+   "elements": []
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "vsl-template",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "check": "python3 scripts/check_layout.py public/scenes.json && python3 scripts/check_sync.py public/scenes.json public/words.json",
+    "stills": "remotion still src/index.ts VSL out/debug.png --props='{\"debug\":true}'",
+    "render": "remotion render src/index.ts VSL out/vsl.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.300",
+    "remotion": "4.0.300",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4"
+  }
+}
