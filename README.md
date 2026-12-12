@@ -60,7 +60,7 @@ Film contoh lengkap ada di [`master-director/examples/pizza`](master-director/ex
 ### Alur kerja
 
 ```mermaid
-flowchart LR
+flowchart TD
   S[Stage S<br>Tulis script bedtime-story] --> G1{{GATE 1<br>script final}}
   G1 --> B[1 Breakdown per baris] --> W[2 World<br>3 konsep, pilih 1] --> P[3 Palet baru] --> C[4 Cast stickman]
   C --> SH[5 Scene dan shot list] --> SFX[6 Sound dan VFX] --> G2{{GATE 2<br>PRODUCTION.md}}
@@ -103,7 +103,7 @@ Skill berhenti di setiap GATE dan menunggu persetujuan sebelum lanjut.
 Struktur, tempo, dan target suara diambil dari benchmark yang dihasilkan **vsl-breakdown** (`references/benchmark-ai-video-bootcamp.md`). Aturan script mengikuti master-director.
 
 ```mermaid
-flowchart LR
+flowchart TD
   E[0 Cek ElevenLabs] --> I[1 Intake offer] --> S[2 Script] --> G2{{GATE 2}} --> A[3 Gaya audio + VO] --> G3{{GATE 3}}
   G3 --> SP[4 Scene plan] --> G4{{GATE 4}} --> BQ[5 Build + QA sebelum render] --> G5{{GATE 5}} --> D[6 QA setelah render + kirim] --> G6{{GATE 6}}
 ```
